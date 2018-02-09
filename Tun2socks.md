@@ -41,7 +41,23 @@ where `<tun_spec>` is:
   * on Linux, `tun0`,
   * on Windows, `"tap0901:<human_name_of_TUN_device>:10.0.0.1:10.0.0.0:255.255.255.0"` (the three numbers are TUN interface IP address, network, and subnet mask).
 
-NOTE: `--netif-ipaddr 10.0.0.2` is not a typo. It specifies the IP address of the virtual router inside the TUN device, and must be different than the IP of the TUN interface itself.
+NOTE: `--netif-ipaddr 10.0.0.2` is not a typo. It specifies the IP address of the virtual router inside the TUN device, and must be different than the IP of the TUN interface itself.   
+
+Window example:  
+```cmd
+ badvpn-tun2socks.exe --tundev "tap0901:adapterName:10.0.0.1:10.0.0.0:255.255.255.0" --netif-ipaddr 10.198.75.60 --netif-netmask 255.255.255.0 --socks-server-addr 127.0.0.1:1080
+```
+window adapterName is   
+![](https://i.imgur.com/JHxBcHh.png)    
+
+### If the parameter `--tundev` fill in the error
+**Wrong demonstration!!!**
+  
+![](https://i.imgur.com/Af1UYJH.png)
+
+
+
+
 
 Now you should be able to ping the virtual router's IP (`10.0.0.2`).
 
