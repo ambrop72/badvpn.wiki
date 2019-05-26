@@ -24,7 +24,7 @@ For Windows, build either:
 First create a TUN device:
 
   * On Linux, use `ip tuntap add dev tun0 mode tun user <someuser>`.
-  * On Windows, [install OpenVPN](http://openvpn.net/index.php/download/community-downloads.html) (or, if you already have it, click the start menu shortcut that creates a new TAP-Win32 device). The new device will appear in `Network Adapters` and will be identifiable by its `Device Name` field (saying Tap-Win32 something).
+  * On Windows, [install tap-windows-*-I601-Win10.exe](https://build.openvpn.net/downloads/releases/) (or, if you already have it, click the start menu shortcut that creates a new TAP-Win32 device). The new device will appear in `Network Adapters` and will be identifiable by its `Device Name` field (saying Tap-Win32 something).
 
 Configure IP for the device: assign IP address 10.0.0.1, netmask 255.255.255.0. To do this on linux do
 ```
