@@ -101,15 +101,17 @@ These routes will not persist across a reboot. You should probably make scripts 
 
 # IPv6 support #
 
-**NOTE:** IPv6 support is only available in the SVN repository, and is not yet in a release version.
-
-IPv6 forwarding in tun2socks works much like IPv4 forwarding. It is enabled using the `--netif-ip6addr` command line option. For example, you can assign the address `fdfe:dcba:9876::1` to the TUN interface, and tell tun2socks to assume the address `fdfe:dcba:9876::2`, like this:
+IPv6 forwarding in tun2socks works much like IPv4 forwarding. It is enabled using the `--netif-ip6addr` command line option. For example, you can assign the address `fdfe:dcba:9876::1` to the TUN interface,
+`sudo ifconfig tun0 inet6 add fdfe:dcba:9876::2/127`
+ and tell tun2socks to assume the gateway address `fdfe:dcba:9876::1`, like this:
 
 ```
-badvpn-tun2socks ...other..options... --netif-ip6addr fdfe:dcba:9876::2
+badvpn-tun2socks ...other..options... --netif-ip6addr fdfe:dcba:9876::1
 ```
 
-Once this is done, you should be able to ping the virtual router inside tun2socks at `fdfe:dcba:9876::2`. To forward IPv6 through tun2socks, update your routing table appropriately.
+Once this is done, you should be able to ping the virtual router inside tun2socks at `fdfe:dcba:9876::1`. To forward IPv6 through tun2socks, update your routing table appropriately.
+
+``
 
 UDP forwarding via `badvpn-udpgw` also supports IPv6. It is irrelevant whether the connection to the `badvpn-udpgw` program is made using IPv4 or IPv6, as long as it works.
 
