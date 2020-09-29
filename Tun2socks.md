@@ -45,7 +45,7 @@ NOTE: `--netif-ipaddr 10.0.0.2` is not a typo. It specifies the IP address of th
 
 Window example:  
 ```cmd
- badvpn-tun2socks.exe --tundev "tap0901:adapterName:10.0.0.1:10.0.0.0:255.255.255.0" --netif-ipaddr 10.198.75.60 --netif-netmask 255.255.255.0 --socks-server-addr 127.0.0.1:1080
+ badvpn-tun2socks.exe --tundev "tap0901:adapterName:10.0.0.1:10.0.0.0:255.255.255.0" --netif-ipaddr 10.0.0.2 --netif-netmask 255.255.255.0 --socks-server-addr 127.0.0.1:1080
 ```
 window adapterName is   
 ![](https://i.imgur.com/JHxBcHh.png)    
