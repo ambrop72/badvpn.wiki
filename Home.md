@@ -1,3 +1,3 @@
-Welcome to the badvpn wiki!
+Welcome to the bad_vpn wiki! What's
 
-[[Tun2socks]]
+Tun_2_socks
